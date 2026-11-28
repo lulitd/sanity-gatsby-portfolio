@@ -1,4 +1,3 @@
-import React from "react";
 import { Grid, Heading, Box } from "theme-ui";
 
 export default function ProjectSection({ title, children }) {

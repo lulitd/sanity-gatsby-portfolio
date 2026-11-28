@@ -1,6 +1,4 @@
-import React from "react";
 import { useSiteMetadata } from "../hooks/use-site-metadata";
-// import { imageUrlFor } from "../lib/image-url";
 import LogoIcon from "./icon/logo";
 export const SEO = ({ title, description, image, pathname, children }) => {
   const {

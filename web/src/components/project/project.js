@@ -1,5 +1,4 @@
 const { isFuture, parseISO } = require("date-fns");
-import React from "react";
 import { buildImageObj } from "../../lib/helpers";
 import PortableTextRenderer from "../sanity/portable-text-renderer";
 import Container from "../container";

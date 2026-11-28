@@ -1,4 +1,3 @@
-import React from "react";
 import SocialsFromBio from "./socials-from-bio";
 import Container from "./container";
 import { alpha } from "@theme-ui/color";

@@ -1,4 +1,3 @@
-import React from "react";
 import { Box } from "theme-ui";
 import { GatsbyImage } from "gatsby-plugin-image";
 import { getGatsbyImageData } from "gatsby-source-sanity";

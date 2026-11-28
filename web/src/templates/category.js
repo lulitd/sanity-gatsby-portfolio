@@ -1,4 +1,3 @@
-import React from "react";
 import { SEO } from "../components/seo";
 import { graphql } from "gatsby";
 import Container from "../components/container";

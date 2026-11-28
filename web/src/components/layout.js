@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from "react";
+import { useEffect, useRef } from "react";
 import Header from "./header";
 import Footer from "./footer";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";

@@ -1,4 +1,3 @@
-import React from "react";
 import ProjectPreview from "./project-preview";
 import { Grid, Box, Heading, Flex } from "theme-ui";
 import ThemedLink from "../atoms/ThemedLink";

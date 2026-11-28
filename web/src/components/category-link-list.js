@@ -1,4 +1,3 @@
-import React from "react";
 import ThemedLink from "./atoms/ThemedLink";
 import { Box } from "theme-ui";
 

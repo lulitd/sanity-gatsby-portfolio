@@ -1,5 +1,3 @@
-import React from "react";
-import HamburgerIcon from "./hamburger";
 import LogoIcon from "./logo";
 import {
   FaFacebookF,
@@ -23,7 +21,7 @@ import {
 } from "react-icons/ai";
 import { CgMenuGridR, CgClose } from "react-icons/cg";
 import { RiUserHeartLine } from "react-icons/ri";
-import { VscTools, VscCloseCompact } from "react-icons/vsc";
+import { VscTools } from "react-icons/vsc";
 import { MdImportantDevices } from "react-icons/md";
 import { IoGameControllerOutline } from "react-icons/io5";
 

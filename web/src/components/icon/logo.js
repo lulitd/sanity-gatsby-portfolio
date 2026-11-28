@@ -1,5 +1,3 @@
-import React from "react";
-
 const strokeStyle = { vectorEffect: "non-scaling-stroke" };
 
 const LogoIcon = (props) => (

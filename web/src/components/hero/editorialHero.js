@@ -1,4 +1,3 @@
-import React from "react";
 import { Box, Text } from "theme-ui";
 import { alpha } from "@theme-ui/color";
 import HeroContent from "./heroContent";

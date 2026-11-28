@@ -1,4 +1,3 @@
-import React from "react";
 import { Box, Heading, Text } from "theme-ui";
 import MediaCarousel from "../MediaCarousel";
 import { imageUrlFor } from "../../lib/image-url";

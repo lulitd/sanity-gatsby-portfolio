@@ -1,4 +1,3 @@
-import React from "react";
 import ReactPlayer from "react-player";
 import { AspectRatio } from "theme-ui";
 function EmbedVideo({ url, ratio = 16 / 9 }) {

@@ -1,4 +1,3 @@
-import React from "react";
 import { Box, Flex, Heading, Text } from "theme-ui";
 import { Link } from "gatsby";
 import { alpha } from "@theme-ui/color";

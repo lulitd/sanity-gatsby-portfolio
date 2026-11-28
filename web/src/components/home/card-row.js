@@ -1,4 +1,3 @@
-import React from "react";
 import Icon from "../icon";
 import { Box, Text, Heading, Card, Grid, Paragraph } from "theme-ui";
 import { alpha, darken, lighten, getColor } from "@theme-ui/color";
@@ -63,7 +62,8 @@ function CardRow({ headingLevel, infoList }) {
         }}
       >
         I work across the space between <br></br>
-        <span
+        <Box
+          as="span"
           sx={{
             "&:before": {
               content: "'<< '",
@@ -74,7 +74,7 @@ function CardRow({ headingLevel, infoList }) {
           }}
         >
           creativity & technology
-        </span>
+        </Box>
       </Text>
 
       <Grid

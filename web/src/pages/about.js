@@ -1,4 +1,3 @@
-import React from "react";
 import { graphql } from "gatsby";
 import { Box, Heading, Grid, Text, Flex } from "theme-ui";
 import { Link } from "gatsby";

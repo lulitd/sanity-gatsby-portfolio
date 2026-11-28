@@ -1,6 +1,4 @@
-import React from "react";
 import { Link } from "gatsby";
-
 import { useThemeUI } from "theme-ui";
 
 const ThemedLink = ({ to, children, variant, sx, ...rest }) => {

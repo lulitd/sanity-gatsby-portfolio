@@ -1,4 +1,4 @@
-import React, { useRef } from "react";
+import { useRef } from "react";
 import { Box, Grid } from "theme-ui";
 import { motion, useScroll, useTransform, useSpring, useReducedMotion } from "framer-motion";
 

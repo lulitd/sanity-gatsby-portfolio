@@ -1,4 +1,3 @@
-import React from "react";
 import { graphql } from "gatsby";
 import { useLocation } from "@reach/router";
 import Container from "../components/container";

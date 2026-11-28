@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useRef } from "react";
 import { navigate } from "gatsby";
 import { Box, Flex, Text, Button } from "theme-ui";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";

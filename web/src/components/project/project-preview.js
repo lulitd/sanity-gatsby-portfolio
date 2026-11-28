@@ -1,5 +1,5 @@
 import React, { useRef, useLayoutEffect } from "react";
-import gsap from "gsap";
+import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ScrambleTextPlugin } from "gsap/ScrambleTextPlugin";
 import { Grid, Box, Heading, Text, Flex, Paragraph } from "theme-ui";

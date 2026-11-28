@@ -1,5 +1,5 @@
 import { graphql, StaticQuery } from "gatsby";
-import React, { useState, useCallback } from "react";
+import { useState, useCallback } from "react";
 import Layout from "../components/layout";
 import GlobalStyle from "../components/globalStyle";
 import { useSiteMetadata } from "../hooks/use-site-metadata";

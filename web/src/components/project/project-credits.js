@@ -1,4 +1,3 @@
-import React from "react";
 import { Box, Grid, Flex, Heading, Text, Link } from "theme-ui";
 import { alpha, lighten } from "@theme-ui/color";
 import Icon from "../icon";

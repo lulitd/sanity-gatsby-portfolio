@@ -1,8 +1,8 @@
-import { graphql, useStaticQuery } from "gatsby"
+import { graphql, useStaticQuery } from "gatsby";
 
 export const useSiteMetadata = () => {
   const data = useStaticQuery(graphql`
-    query{
+    query {
       site {
         siteMetadata {
           description
@@ -27,32 +27,31 @@ export const useSiteMetadata = () => {
             name
           }
           socialImage {
-             asset {
-          gatsbyImageData(fit: FILLMAX, placeholder: BLURRED)
-        }
+            asset {
+              gatsbyImageData(fit: FILLMAX, placeholder: BLURRED)
+            }
           }
           description
         }
       }
     }
-  `); 
-  const  {siteMetadata}= data.site;
-  const  sanity=data.allSanitySiteSettings.nodes[0];
-  
-  const siteSettings={
+  `);
+  const { siteMetadata } = data.site;
+  const sanity = data.allSanitySiteSettings.nodes[0];
+
+  const siteSettings = {
     title: sanity.title ?? siteMetadata.title,
     description: sanity.description?.trim() ?? siteMetadata.description,
     image: siteMetadata.image,
     sanityImg: sanity.socialImage,
-    siteUrl:siteMetadata.siteUrl,
+    siteUrl: siteMetadata.siteUrl,
     keywords: sanity.keywords,
-    twitterUsername:  siteMetadata.twitterUsername,
-    statusAvailablity:sanity.statusAvailablity,
-    statusMessage:sanity.statusMessage,
-    contactEmail:sanity.contactEmail,
-    author: sanity.author
+    twitterUsername: siteMetadata.twitterUsername,
+    statusAvailablity: sanity.statusAvailablity,
+    statusMessage: sanity.statusMessage,
+    contactEmail: sanity.contactEmail,
+    author: sanity.author,
   };
-    
-  return siteSettings; 
-}
 
+  return siteSettings;
+};

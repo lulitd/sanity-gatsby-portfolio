@@ -1,4 +1,4 @@
-import React, { useRef } from "react";
+import { useRef } from "react";
 import { Box } from "theme-ui";
 import { motion, useScroll, useTransform, useSpring, useReducedMotion } from "framer-motion";
 import SanityImage from "../atoms/image";

@@ -1,4 +1,3 @@
-import React from "react";
 import Layout from "../containers/layoutContainer";
 import { SEO } from "../components/seo";
 import Container from "../components/container";

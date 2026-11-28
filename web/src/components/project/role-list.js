@@ -1,4 +1,3 @@
-import React from "react";
 import { ucfirst } from "../../lib/string-utils";
 import { Box, Grid, Text, Link, Heading, Paragraph } from "theme-ui";
 import { darken, lighten, alpha, desaturate } from "@theme-ui/color";

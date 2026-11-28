@@ -1,4 +1,3 @@
-import React from "react";
 import { SEO } from "../components/seo";
 import Container from "../components/container";
 import { Heading, Flex, Paragraph } from "theme-ui";

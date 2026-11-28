@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { Box, Button } from "theme-ui";
 import { alpha } from "@theme-ui/color";
 import { createPortal } from "react-dom";
@@ -412,7 +412,7 @@ export default function MediaCarousel({
 
   const closeLightbox = useCallback(() => {
     setLightboxOpen(false);
-    requestAnimationFrame(() => launchRef.current?.focus?.());
+    window.requestAnimationFrame(() => launchRef.current?.focus?.());
   }, []);
 
   useEffect(() => {

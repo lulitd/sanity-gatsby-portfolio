@@ -1,4 +1,3 @@
-import React from "react";
 import { Box, Flex, Grid, Heading, Text } from "theme-ui";
 import Container from "../container";
 import AnimWebBanner from "../../animIcons/animWebBanner";

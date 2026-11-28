@@ -1,4 +1,3 @@
-import React from "react";
 import { Box, Text, Flex } from "theme-ui";
 import { alpha } from "@theme-ui/color";
 import { keyframes } from "@emotion/react";

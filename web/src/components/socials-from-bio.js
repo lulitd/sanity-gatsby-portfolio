@@ -1,4 +1,3 @@
-import React from "react";
 import Icon from "./icon";
 import { Button, Box, Text } from "theme-ui";
 

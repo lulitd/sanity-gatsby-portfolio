@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import Icon from "./icon";
 import { Button, Box, Flex } from "theme-ui";
 import Container from "./container";
@@ -22,7 +22,9 @@ const Branding = (props) => (
           display: "inline-block",
         }}
       />
-      <span sx={{ fontSize: "20px", pl: 1, display: ["inherit", "none", "inherit"] }}>Lalaine</span>
+      <Box as="span" sx={{ fontSize: "20px", pl: 1, display: ["inherit", "none", "inherit"] }}>
+        Lalaine
+      </Box>
     </ThemedLink>
   </Box>
 );

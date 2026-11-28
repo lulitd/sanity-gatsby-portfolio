@@ -1,5 +1,3 @@
-import React from "react";
-//import Image from "gatsby-plugin-sanity-image";
 import { Box, Text } from "theme-ui";
 import { alpha } from "@theme-ui/color";
 import SanityImage from "./image";

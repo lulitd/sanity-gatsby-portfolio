@@ -1,4 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Box, Text } from "theme-ui";
 import Icon from "../icon";
 
@@ -76,13 +76,19 @@ const MotionClip = ({
     const node = containerRef.current;
     if (!node) return;
 
-    const nearObserver = new IntersectionObserver(([entry]) => setNearView(entry.isIntersecting), {
-      rootMargin: "200px",
-    });
+    const nearObserver = new window.IntersectionObserver(
+      ([entry]) => setNearView(entry.isIntersecting),
+      {
+        rootMargin: "200px",
+      },
+    );
 
-    const viewObserver = new IntersectionObserver(([entry]) => setInView(entry.isIntersecting), {
-      threshold: 0.25,
-    });
+    const viewObserver = new window.IntersectionObserver(
+      ([entry]) => setInView(entry.isIntersecting),
+      {
+        threshold: 0.25,
+      },
+    );
 
     nearObserver.observe(node);
     viewObserver.observe(node);

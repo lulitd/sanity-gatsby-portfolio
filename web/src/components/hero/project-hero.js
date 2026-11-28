@@ -1,5 +1,3 @@
-import React from "react";
-
 import ParallaxHero from "./parallaxHero";
 import SplitHero from "./splitHero";
 import EditorialHero from "./editorialHero";

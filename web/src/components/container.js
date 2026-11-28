@@ -1,4 +1,3 @@
-import React from "react";
 import { Container as UiContainer } from "theme-ui";
 
 const Container = ({ sx, ...props }) => {

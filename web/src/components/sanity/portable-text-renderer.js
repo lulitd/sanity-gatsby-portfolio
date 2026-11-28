@@ -1,4 +1,3 @@
-import React from "react";
 import { PortableText } from "@portabletext/react";
 import { Themed } from "@theme-ui/mdx";
 import { Box, Message } from "theme-ui";
