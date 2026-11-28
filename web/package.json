@@ -10,7 +10,8 @@
     "dev": "gatsby develop",
     "dev-clean": "npm run clean-cache && gatsby develop -H 0.0.0.0",
     "lint": "eslint .",
-    "format": "prettier-eslint --write \"**/*.js\" \"!.cache/**\" \"!node_modules/**\" \"!public/**\"",
+    "format": "prettier --write \"**/*.js\"",
+    "format:check": "prettier --check \"**/*.js\"",
     "test": "echo \"Write tests! -> https://gatsby.app/unit-testing\""
   },
   "dependencies": {
@@ -46,12 +47,14 @@
     "@svgr/webpack": "^8.1.0",
     "dotenv": "^16.6.1",
     "eslint": "^8.57.1",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-config-standard": "^17.1.0",
     "eslint-config-standard-react": "^13.0.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-promise": "^6.6.0",
     "eslint-plugin-react": "^7.37.5",
+    "prettier": "^3.10.1",
     "prettier-eslint-cli": "^7.1.0"
   }
 }

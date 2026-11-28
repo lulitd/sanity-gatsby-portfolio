@@ -1,14 +1,16 @@
 module.exports = {
-  extends: ['standard', 'standard-react'],
-  parser: 'babel-eslint',
+  extends: ["standard", "standard-react", "prettier"],
+  parser: "@babel/eslint-parser",
+  parserOptions: {
+    requireConfigFile: false,
+  },
   rules: {
-    'react/prop-types': 0,
-    'object-curly-spacing': ['error', 'never']
+    "react/prop-types": 0,
   },
   settings: {
     react: {
-      pragma: 'React',
-      version: '16.8.6'
-    }
-  }
-}
+      pragma: "React",
+      version: "detect",
+    },
+  },
+};

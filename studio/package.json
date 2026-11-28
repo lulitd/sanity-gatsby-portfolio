@@ -7,11 +7,12 @@
   "scripts": {
     "start": "pnpm exec sanity start",
     "dev": "pnpm exec sanity dev",
-    "format": "prettier-eslint --write \"**/*.js\" \"!node_modules/**\"",
     "build": "pnpm exec sanity  build",
     "graphql-deploy": "pnpm exec sanity  graphql deploy --playground",
     "graphql-deploy--force": "pnpm exec sanity  graphql deploy --playground --force",
     "lint": "eslint .",
+    "format": "prettier --write \"**/*.js\"",
+    "format:check": "prettier --check \"**/*.js\"",
     "test": "pnpm exec sanity check"
   },
   "dependencies": {
@@ -31,12 +32,14 @@
   },
   "devDependencies": {
     "eslint": "^8.57.1",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-config-standard": "^17.1.0",
     "eslint-config-standard-react": "^13.0.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-promise": "^6.6.0",
     "eslint-plugin-react": "^7.37.5",
+    "prettier": "^3.10.1",
     "prettier-eslint-cli": "^7.1.0"
   }
 }
