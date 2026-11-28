@@ -5,13 +5,13 @@ const Container = ({ sx, ...props }) => {
   var style = {
     mx: "auto",
     px: [3, 3, 4],
-    py: [3]
+    py: [3],
   };
   return (
     <UiContainer
       sx={{
         ...style,
-        ...sx
+        ...sx,
       }}
       {...props}
     >
