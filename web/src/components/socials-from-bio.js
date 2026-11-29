@@ -2,9 +2,9 @@ import Icon from "./icon";
 import { Button, Box, Text } from "theme-ui";
 
 function SocialsFromBio({ bio, withLabels, iconStyle }) {
-  let socials = [];
+  const socials = [];
 
-  //if (!bio) return null;
+  // if (!bio) return null;
 
   if (bio.twitter) socials.push({ name: "twitter", link: bio.twitter });
   if (bio.instagram) socials.push({ name: "instagram", link: bio.instagram });

@@ -7,7 +7,6 @@ import ThemedLink from "../components/atoms/ThemedLink";
 import SanityMediaCarousel from "../components/atoms/sanityMediaCarousel";
 import GraphQLErrorList from "../components/graphql-error-list";
 import { SEO } from "../components/seo";
-import ProjectSection from "../components/project/projectSection";
 import PortableTextRenderer from "../components/sanity/portable-text-renderer";
 import SanityImage from "../components/atoms/image";
 import AnimWebBanner from "../animIcons/animWebBanner";

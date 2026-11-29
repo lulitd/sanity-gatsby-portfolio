@@ -61,13 +61,7 @@ const AboutTimeline = ({ milestones = [] }) => {
                   textAlign: "right",
                 }}
               >
-                {dateTitle ? (
-                  <Text as="span">{dateTitle}</Text>
-                ) : showYear ? (
-                  <Text as="time" dateTime={String(year)}>
-                    {year}
-                  </Text>
-                ) : null}
+                {dateLabel ? <Text as="span">{dateLabel}</Text> : null}
               </Box>
 
               {/* Timeline track */}

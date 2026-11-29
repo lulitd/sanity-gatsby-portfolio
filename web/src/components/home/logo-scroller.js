@@ -54,7 +54,7 @@ function LogoScroller({ title, logos, logoHeight, duration, backgroundColor, ...
   duration = duration ?? 30;
   backgroundColor = backgroundColor ?? "third";
 
-  if (!logos || logos.length == 0) return null;
+  if (!logos || logos.length === 0) return null;
 
   return (
     <Box>

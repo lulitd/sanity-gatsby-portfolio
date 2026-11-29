@@ -1,4 +1,3 @@
-import Icon from "./icon";
 import { Box, Paragraph } from "theme-ui";
 import { keyframes } from "@emotion/react";
 import Obfuscate from "react-obfuscate";

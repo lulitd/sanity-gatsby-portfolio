@@ -1,27 +1,20 @@
-import { ucfirst } from "../../lib/string-utils";
-import { Box, Grid, Text, Link, Heading, Paragraph } from "theme-ui";
-import { darken, lighten, alpha, desaturate } from "@theme-ui/color";
+import { Box, Grid, Link, Heading, Paragraph } from "theme-ui";
+import { desaturate } from "@theme-ui/color";
 import Icon from "../icon";
 
 const ConditionalWrapper = ({ condition, wrapper, children }) =>
   condition ? wrapper(children) : children;
 
-function ConditionalIcon(asset) {
-  if (!asset) return null;
-  return !asset.metadata.isOpaque;
-}
-
 export default function RoleList(props) {
   const { items, title, style } = props;
 
-  var largeColumnCount = 3;
+  let largeColumnCount = 3;
 
   if (items.length < 3) largeColumnCount = items.length;
-  else if (items.length == 4) largeColumnCount = 2;
+  else if (items.length === 4) largeColumnCount = 2;
 
-  var mediumColumnCount = 2;
-  if (items.length < 3) mediumColumnCount = items.length;
-  else if (items.length == 4) mediumColumnCount = 2;
+  const mediumColumnCount = Math.min(items.length, 2);
+
   return (
     <Box sx={style}>
       <Heading

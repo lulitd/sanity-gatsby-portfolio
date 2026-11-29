@@ -1,4 +1,4 @@
-import { getColor, shade, lightness, lighten, alpha, darken } from "@theme-ui/color";
+import { lightness, lighten, darken } from "@theme-ui/color";
 
 const theme = {
   sizes: {

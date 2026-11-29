@@ -1,17 +1,9 @@
-import { graphql } from "gatsby";
 import Container from "../components/container";
-import GraphQLErrorList from "../components/graphql-error-list";
 import { SEO } from "../components/seo";
 import AnimHello from "../animIcons/animHello";
 import { Label, Input, Textarea, Button, Heading, Box, Grid, Paragraph } from "theme-ui";
 
-const ContactPage = (props) => {
-  const { data, errors } = props;
-
-  if (errors) {
-    return <GraphQLErrorList errors={errors} />;
-  }
-
+const ContactPage = () => {
   return (
     <Container>
       <Heading

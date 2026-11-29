@@ -1,26 +1,7 @@
-import { graphql, StaticQuery } from "gatsby";
 import { useState, useCallback } from "react";
 import Layout from "../components/layout";
 import GlobalStyle from "../components/globalStyle";
 import { useSiteMetadata } from "../hooks/use-site-metadata";
-
-const query = graphql`
-  query SiteTitleQuery {
-    site: sanitySiteSettings(_id: { regex: "/(drafts.|)siteSettings/" }) {
-      title
-      statusAvailablity
-      statusMessage
-      contactEmail
-      author {
-        github
-        instagram
-        twitter
-        linkedin
-        name
-      }
-    }
-  }
-`;
 
 function LayoutContainer(props) {
   const [showNav, setShowNav] = useState(false);
@@ -41,9 +22,9 @@ function LayoutContainer(props) {
         {...props}
         showNav={showNav}
         authorStatus={{
-          statusAvailablity: statusAvailablity,
-          statusMessage: statusMessage,
-          contactEmail: contactEmail,
+          statusAvailablity,
+          statusMessage,
+          contactEmail,
         }}
         siteTitle={title}
         onHideNav={handleHideNav}

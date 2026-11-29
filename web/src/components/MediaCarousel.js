@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Box, Button } from "theme-ui";
-import { alpha } from "@theme-ui/color";
 import { createPortal } from "react-dom";
 import ReactPlayer from "react-player";
 import MotionClip from "./atoms/motionClip";
@@ -218,8 +217,6 @@ function Media({ item, active, fullscreen = false, onImageClick, onVideoPlay, on
     if (!active) return null;
     const sources = item.sources?.length ? item.sources : null;
     const source = item.src || (sources ? sources.map(({ src, type }) => ({ src, type })) : null);
-
-    const previewUrl = thumbnailFor(item);
 
     if (!source)
       return (
@@ -467,34 +464,40 @@ export default function MediaCarousel({
     };
   }, [lightboxOpen, closeLightbox, navigate]);
 
-  function handleTouchStart(event) {
+  const handleTouchStart = useCallback((event) => {
     const t = event.touches[0];
     touchStart.current = { x: t.clientX, y: t.clientY };
-  }
+  }, []);
 
-  function handleTouchEnd(event) {
-    if (!touchStart.current || !event.changedTouches.length) return;
-    const t = event.changedTouches[0];
-    const dx = t.clientX - touchStart.current.x;
-    const dy = t.clientY - touchStart.current.y;
-    touchStart.current = null;
-    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) navigate(dx < 0 ? 1 : -1);
-  }
+  const handleTouchEnd = useCallback(
+    (event) => {
+      if (!touchStart.current || !event.changedTouches.length) return;
+      const t = event.changedTouches[0];
+      const dx = t.clientX - touchStart.current.x;
+      const dy = t.clientY - touchStart.current.y;
+      touchStart.current = null;
+      if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) navigate(dx < 0 ? 1 : -1);
+    },
+    [navigate],
+  );
 
-  function handleInlineKey(event) {
-    if (lightboxOpen || event.altKey || event.ctrlKey || event.metaKey) return;
-    if (event.target.closest?.("iframe, video, .react-player__preview")) return;
-    // On thumbnail buttons, allow native button behavior and don't steal their arrow keys.
-    if (event.target.closest?.('[data-carousel-thumbnail="true"]')) return;
-    if (event.key === "ArrowRight") {
-      event.preventDefault();
-      navigate(1);
-    }
-    if (event.key === "ArrowLeft") {
-      event.preventDefault();
-      navigate(-1);
-    }
-  }
+  const handleInlineKey = useCallback(
+    (event) => {
+      if (lightboxOpen || event.altKey || event.ctrlKey || event.metaKey) return;
+      if (event.target.closest?.("iframe, video, .react-player__preview")) return;
+      // On thumbnail buttons, allow native button behavior and don't steal their arrow keys.
+      if (event.target.closest?.('[data-carousel-thumbnail="true"]')) return;
+      if (event.key === "ArrowRight") {
+        event.preventDefault();
+        navigate(1);
+      }
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        navigate(-1);
+      }
+    },
+    [lightboxOpen, navigate],
+  );
 
   if (!total) return null;
 

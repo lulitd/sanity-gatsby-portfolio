@@ -1,18 +1,15 @@
 import { useSiteMetadata } from "../hooks/use-site-metadata";
-import LogoIcon from "./icon/logo";
+
 export const SEO = ({ title, description, image, pathname, children }) => {
   const {
     title: defaultTitle,
     description: defaultDescription,
     image: defaultImage,
     siteUrl,
-    sanityImg,
     twitterUsername,
-    keywords,
   } = useSiteMetadata();
 
   let imgURL;
-  // if (sanityImg) imgURL = imageUrlFor(sanityImg);
 
   const seo = {
     title: [title, defaultTitle].filter(Boolean).join(" — "),

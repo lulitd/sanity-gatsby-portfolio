@@ -1,21 +1,10 @@
-import Layout from "../containers/layoutContainer";
 import { SEO } from "../components/seo";
 import Container from "../components/container";
-import { Heading, Flex, Button, Box, Card, Grid, Paragraph, Message } from "theme-ui";
+import { Heading, Button, Box, Grid, Paragraph, Message } from "theme-ui";
 import { Themed } from "@theme-ui/mdx";
 import ThemedLink from "../components/atoms/ThemedLink";
 import Icon from "../components/icon";
-import ProjectPreview from "../components/project/project-preview";
 
-const placeHolderProject = {
-  slug: {
-    current: "",
-  },
-  title: "Test Title",
-  subtitle: " This is a subtitle. It can be a bit long.",
-  categories: [{ title: "Category A" }, { title: "Category B" }, { title: "Category C" }],
-  bgURL: "../code_bg-med.jpg",
-};
 const StylePreviewPage = () => (
   <>
     <Container>

@@ -1,6 +1,5 @@
-import Icon from "../icon";
-import { Box, Text, Heading, Card, Grid, Paragraph } from "theme-ui";
-import { alpha, darken, lighten, getColor } from "@theme-ui/color";
+import { Box, Text, Heading, Card, Grid } from "theme-ui";
+import { alpha, darken, getColor } from "@theme-ui/color";
 import { keyframes } from "@emotion/react";
 
 const travelPath = keyframes`
@@ -84,7 +83,7 @@ function CardRow({ headingLevel, infoList }) {
           "--rectInset": ["10%", "25%"],
           position: "relative",
           isolation: "isolate",
-          //dotted rect
+          // dotted rect
           "&:before": {
             content: '""',
             position: "absolute",

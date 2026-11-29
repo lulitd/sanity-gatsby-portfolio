@@ -1,7 +1,7 @@
 import { Container as UiContainer } from "theme-ui";
 
 const Container = ({ sx, ...props }) => {
-  var style = {
+  const style = {
     mx: "auto",
     px: [3, 3, 4],
     py: [3],

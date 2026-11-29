@@ -4,7 +4,6 @@ import { Button, Box, Flex } from "theme-ui";
 import Container from "./container";
 import ThemedLink from "./atoms/ThemedLink";
 import { alpha } from "@theme-ui/color";
-import StatusPill from "./status-pill";
 
 const Branding = (props) => (
   <Box flex="1">

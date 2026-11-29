@@ -1,7 +1,6 @@
 import { Box, Text } from "theme-ui";
 import { alpha } from "@theme-ui/color";
 import HeroContent from "./heroContent";
-import theme from "../../gatsby-plugin-theme-ui";
 
 const EditorialHero = ({ title, subtitle, socialIcons, categories = [] }) => {
   const category = categories?.[0]?.title;
@@ -36,7 +35,7 @@ const EditorialHero = ({ title, subtitle, socialIcons, categories = [] }) => {
           lineHeight: 0.8,
           textTransform: "uppercase",
           color: alpha("primary", 0.02),
-          WebkitTextStroke: (theme) => `1px ${alpha("primary", 0.15)(theme)}`,
+          WebkitTextStroke: (t) => `1px ${alpha("primary", 0.15)(t)}`,
           pointerEvents: "none",
           userSelect: "none",
           textAlign: "right",

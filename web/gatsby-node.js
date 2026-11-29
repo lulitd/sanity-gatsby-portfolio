@@ -102,7 +102,7 @@ async function createPortfolioViewPages(graphql, actions, reporter) {
   const portfolioViews = result.data?.portfolioViews?.nodes ?? [];
 
   portfolioViews.forEach((view) => {
-    const { id, slug, title } = view;
+    const { id, slug } = view;
 
     if (!slug?.current) return;
 

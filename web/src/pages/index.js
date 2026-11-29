@@ -1,12 +1,10 @@
 import { graphql } from "gatsby";
-import { useThemeUI, Grid, Heading, Text, Paragraph, Flex, Box, Card } from "theme-ui";
-import { alpha } from "@theme-ui/color";
+import { Grid, Heading, Text, Paragraph, Flex, Box } from "theme-ui";
 import {
   mapEdgesToNodes,
   filterOutDocsWithoutSlugs,
   filterOutDocsPublishedInTheFuture,
 } from "../lib/helpers";
-import { motion, useReducedMotion } from "framer-motion";
 import { SEO } from "../components/seo";
 import Container from "../components/container";
 import GraphQLErrorList from "../components/graphql-error-list";
@@ -14,7 +12,6 @@ import ProjectPreviewGrid from "../components/project/project-preview-grid";
 import ThemedLink from "../components/atoms/ThemedLink";
 import LogoScroller from "../components/home/logo-scroller";
 import CardRow from "../components/home/card-row";
-import StatusPill from "../components/status-pill";
 import SanityImage from "../components/atoms/image";
 import WorkingApproach from "../components/home/work-approach";
 
@@ -126,11 +123,6 @@ export const query = graphql`
 
 const IndexPage = (props) => {
   const { data, errors } = props;
-
-  const context = useThemeUI();
-  const { colors } = context.theme;
-
-  const reduceMotion = useReducedMotion();
 
   if (errors) {
     return <GraphQLErrorList errors={errors} />;
@@ -397,7 +389,7 @@ const IndexPage = (props) => {
             sx={{
               mx: ["auto", "auto", "auto"],
               px: [2, 3, 4],
-              //pb: [4, 4, 5],
+              // pb: [4, 4, 5],
             }}
           >
             <Heading

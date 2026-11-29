@@ -162,7 +162,7 @@ const ProjectTemplate = (props) => {
   const { data, errors } = props;
   const project = data && data.project;
 
-  let awards = [];
+  const awards = [];
 
   data.awards.edges.forEach(function (obj) {
     awards.push(obj.node);

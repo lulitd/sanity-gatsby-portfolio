@@ -1,17 +1,14 @@
-const { isFuture, parseISO } = require("date-fns");
-import { buildImageObj } from "../../lib/helpers";
 import PortableTextRenderer from "../sanity/portable-text-renderer";
 import Container from "../container";
-import RoleList from "./role-list";
 import SocialsFromBio from "../socials-from-bio";
 import ProjectPreviewGrid from "./project-preview-grid";
-import ParallaxHero from "../hero/parallaxHero";
-import { Grid, Heading, Box, Text, Flex } from "theme-ui";
+import { Grid, Heading, Box, Text } from "theme-ui";
 import ThemedLink from "../atoms/ThemedLink";
 import { alpha, lighten } from "@theme-ui/color";
 import ProjectSection from "./projectSection";
 import ProjectHero from "../hero/project-hero";
 import ProjectCredits from "./project-credits";
+const { isFuture, parseISO } = require("date-fns");
 function Project(props) {
   const {
     _rawProjectBrief,
@@ -27,22 +24,17 @@ function Project(props) {
     mainImage,
     relatedProjects,
     awards,
-    youtube,
-    website,
-    instagram,
-    github,
-    twitter,
     heroLayout,
     heroImagePosition,
   } = props;
 
   const collaborators = members;
 
-  let merged = [...(accolades ?? []), ...(awards ?? [])];
+  const merged = [...(accolades ?? []), ...(awards ?? [])];
 
-  const allIds = merged.map((el) => el["_id"]);
+  const allIds = merged.map((el) => el._id);
   const uniqueAccolades = merged.filter((obj, index) => {
-    return allIds.indexOf(obj["_id"]) === index;
+    return allIds.indexOf(obj._id) === index;
   }); // removing all duplicates
 
   uniqueAccolades.sort((a, b) => a.date - b.date).reverse();

@@ -1,6 +1,5 @@
-import { graphql } from "gatsby";
+import { graphql, Link } from "gatsby";
 import { Box, Heading, Grid, Text, Flex } from "theme-ui";
-import { Link } from "gatsby";
 import Container from "../components/container";
 import GraphQLErrorList from "../components/graphql-error-list";
 import { SEO } from "../components/seo";
@@ -151,9 +150,9 @@ const AboutPage = ({ data, errors }) => {
           <Box mx={["auto", "auto", 0]}>
             <EditorialHeader
               number="01"
-              label={about.heroLabel || "INTRODUCTION"}
-              title={about.heroHeading || "About"}
-              description={about.heroIntro}
+              label={heroLabel || "INTRODUCTION"}
+              title={heroHeading || "About"}
+              description={heroIntro}
               as="h1"
               variant="hero"
             />
@@ -192,9 +191,9 @@ const AboutPage = ({ data, errors }) => {
       <Box as="section" sx={{ mb: 7 }}>
         <EditorialHeader
           number="02"
-          label={about.timelineLabel || "THE JOURNEY"}
-          title={about.timelineHeading || "The Journey"}
-          description={about.timelineIntro}
+          label={timelineLabel || "THE JOURNEY"}
+          title={timelineHeading || "The Journey"}
+          description={timelineIntro}
           descriptionWidth="100%"
         />
 
@@ -279,8 +278,8 @@ const AboutPage = ({ data, errors }) => {
       <Box as="section" sx={{ mb: 7 }}>
         <EditorialHeader
           number="03"
-          label={about.personalLabel || "BEYOND THE WORK"}
-          title={about.personalHeading || "Beyond the Work"}
+          label={personalLabel || "BEYOND THE WORK"}
+          title={personalHeading || "Beyond the Work"}
         />
 
         {_rawPersonalDescription?.length > 0 && (
