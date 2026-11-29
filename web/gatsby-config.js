@@ -19,14 +19,12 @@ module.exports = {
   },
   plugins: [
     {
-      resolve: `gatsby-plugin-gtag`,
+      resolve: "gatsby-plugin-google-gtag",
       options: {
-        // your google analytics tracking id
-        trackingId: `G-XHPV06ELL1`,
-        // Puts tracking script in the head instead of the body
-        head: false,
-        // enable ip anonymization
-        anonymize: true,
+        trackingIds: ["G-XHPV06ELL1"],
+        gtagConfig: {
+          send_page_view: false,
+        },
       },
     },
     "gatsby-plugin-theme-ui",
