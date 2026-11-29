@@ -105,4 +105,4 @@ patchedDependencies:
   gatsby-core-utils@4.16.0: patches/gatsby-core-utils@4.16.0.patch
   gatsby-parcel-config@1.16.0: patches/gatsby-parcel-config@1.16.0.patch
   gatsby-source-filesystem@5.16.0: patches/gatsby-source-filesystem@5.16.0.patch
-shamefullyHoist: true
+shamefullyHoist: false
