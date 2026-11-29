@@ -15,7 +15,6 @@
     "dev:studio": "pnpm --filter ./studio dev",
     "build:web": "pnpm --filter ./web build",
     "build:studio": "pnpm --filter ./studio build",
-    "graphql-deploy": "pnpm --filter ./studio graphql-deploy",
-    "postinstall": "pnpm rebuild sharp"
+    "graphql-deploy": "pnpm --filter ./studio graphql-deploy"
   }
 }
