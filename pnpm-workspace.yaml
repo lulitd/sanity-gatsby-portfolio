@@ -94,8 +94,8 @@ overrides:
 
   "socket.io-parser@~4.2.4": "4.2.7"
 
-  # Engine.IO security patch
-  "socket.io@4.8.3>engine.io": "6.6.10"
+  # Engine.IO security patch (GHSA-v775-f652-7rv6)
+  "socket.io@4.8.3>engine.io": "6.6.13"
   "socket.io@4.8.3>socket.io-adapter": "2.5.9"
 
   "gatsby-parcel-config@1.16.0>@parcel/reporter-dev-server": "-"
