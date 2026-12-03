@@ -9,6 +9,7 @@ import ProjectSection from "./projectSection";
 import ProjectHero from "../hero/project-hero";
 import ProjectCredits from "./project-credits";
 const { isFuture, parseISO } = require("date-fns");
+
 function Project(props) {
   const {
     _rawProjectBrief,
@@ -55,7 +56,11 @@ function Project(props) {
         {categories.reduce((acm, cat) => {
           if (cat && cat.title && cat.slug) {
             const el = (
-              <Box as="li" sx={{ display: "inline-block", mx: [2], my: [4] }} key={`li_${cat._id}`}>
+              <Box
+                as="li"
+                sx={{ display: "inline-block", mx: [2], my: [4] }}
+                key={cat.slug.current}
+              >
                 <ThemedLink to={`/projects/?category=${cat.slug.current}`} variant="outlineBtn">
                   #{cat.title}
                 </ThemedLink>
@@ -93,7 +98,7 @@ function Project(props) {
       >
         {roles.map((role) => {
           return (
-            <Box as="li" key={role._id}>
+            <Box as="li" key={role._key}>
               <Text
                 sx={{
                   whiteSpace: "pre-wrap",
@@ -150,7 +155,7 @@ function Project(props) {
           return (
             <Box
               as="li"
-              key={tech._id}
+              key={tech._key}
               sx={{
                 mb: [2],
               }}

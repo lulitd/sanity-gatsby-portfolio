@@ -27,7 +27,7 @@
     "@theme-ui/typography": "^0.17.4",
     "babel-preset-gatsby": "^3.16.0",
     "date-fns": "^2.30.0",
-    "framer-motion": "^12.38.0",
+    "framer-motion": "^12.43.0",
     "gatsby": "^5.16.1",
     "gatsby-adapter-netlify": "^1.4.0",
     "gatsby-plugin-google-gtag": "5.16.0",

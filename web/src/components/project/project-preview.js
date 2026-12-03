@@ -91,42 +91,28 @@ function ProjectPreview({
           );
         });
 
-        tl.from(
-          "[data-animate='categories']",
-          {
-            autoAlpha: 0,
-            y: 10,
-            stagger: 0.1,
-          },
-          0,
-        );
-        tl.from(
-          "[data-animate='roles']",
-          {
-            autoAlpha: 0,
-            y: 10,
-            stagger: 0.1,
-          },
-          "-=0.2",
-        )
-          .from(
-            "[data-animate='description']",
-            {
-              autoAlpha: 0,
-              y: 15,
-            },
-            "-=0.4",
-          )
-          .from(
-            "[data-animate='button']",
-            {
-              autoAlpha: 0,
-              y: 10,
-            },
-            "-=0.4",
-          )
-          .from(
-            "[data-animate='image']",
+        const categoriesTarget = element.querySelector('[data-animate="categories"]');
+        const rolesTarget = element.querySelector('[data-animate="roles"]');
+        const descriptionTarget = element.querySelector('[data-animate="description"]');
+        const imageTarget = element.querySelector('[data-animate="image"]');
+
+        if (categoriesTarget) {
+          tl.from(categoriesTarget, { autoAlpha: 0, y: 10, stagger: 0.1 }, 0);
+        }
+
+        if (rolesTarget) {
+          tl.from(rolesTarget, { autoAlpha: 0, y: 10, stagger: 0.1 }, "-=0.2");
+        }
+
+        if (descriptionTarget) {
+          tl.from(descriptionTarget, { autoAlpha: 0, y: 15 }, "-=0.4");
+        }
+
+        tl.from('[data-animate="button"]', { autoAlpha: 0, y: 10 }, "-=0.4");
+
+        if (imageTarget) {
+          tl.from(
+            imageTarget,
             {
               autoAlpha: 0,
               x: isMobile ? 0 : 10,
@@ -135,6 +121,7 @@ function ProjectPreview({
             },
             isMobile ? 0 : 0.2,
           );
+        }
 
         const trigger = ScrollTrigger.create({
           trigger: element,

@@ -42,6 +42,7 @@ export const query = graphql`
         }
 
         roles {
+          _key
           fieldTitle
           fieldInfo
         }
@@ -95,10 +96,12 @@ export const query = graphql`
       title
       subtitle
       roles {
+        _key
         fieldTitle
         fieldInfo
       }
       technologies {
+        _key
         fieldTitle
         fieldInfo
       }
