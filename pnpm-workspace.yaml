@@ -109,6 +109,11 @@ overrides:
   "gatsby-plugin-sharp@5.16.0>sharp": "0.35.5"
   "gatsby-plugin-manifest@5.16.0>sharp": "0.35.5"
 
+  # WebSocket security patches
+  # GHSA-37g9-w4hg-h9qr
+  "@module-federation/dts-plugin@2.9.3>ws": "8.23.0"
+  "engine.io-client@6.6.8>ws": "8.23.0"
+
 patchedDependencies:
   "@graphql-tools/utils@8.13.1": patches/@graphql-tools__utils@8.13.1.patch
   "@graphql-tools/utils@9.2.1": patches/@graphql-tools__utils@9.2.1.patch
