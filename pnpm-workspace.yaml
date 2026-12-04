@@ -118,6 +118,10 @@ overrides:
   # Skills archive extraction compatibility verified with tar 8
   "skills@1.10.0>tar": "8.1.2"
 
+  # Terser source map content leakage
+  # GHSA-6jpm-p5cq-9q44
+  "terser@^5.0.0": "5.51.4"
+
 patchedDependencies:
   "@graphql-tools/utils@8.13.1": patches/@graphql-tools__utils@8.13.1.patch
   "@graphql-tools/utils@9.2.1": patches/@graphql-tools__utils@9.2.1.patch
