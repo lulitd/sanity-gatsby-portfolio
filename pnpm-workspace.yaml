@@ -16,7 +16,12 @@ overrides:
 
   "@graphql-codegen/plugin-helpers@2.7.2>lodash": "4.18.1"
   "@graphql-codegen/plugin-helpers@3.1.2>lodash": "4.18.1"
-  "@oclif/core@4.14.0>minimatch": "11.0.1"
+
+  # Minimatch security patches
+  # GHSA-cf2h-pxjq-68xw
+  # GHSA-c859-jr93-m5j4
+  "@oclif/core@4.14.0>minimatch": "11.0.10"
+
   "@sanity/uuid@3.0.3>uuid": "11.1.1"
 
   # SVGO 3.x security patch — SVG component compilation
