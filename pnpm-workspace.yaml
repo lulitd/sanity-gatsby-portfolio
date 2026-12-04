@@ -112,7 +112,11 @@ overrides:
   # WebSocket security patches
   # GHSA-37g9-w4hg-h9qr
   "@module-federation/dts-plugin@2.9.3>ws": "8.23.0"
+  "@module-federation/dts-plugin@2.9.4>ws": "8.23.0"
   "engine.io-client@6.6.8>ws": "8.23.0"
+
+  # Skills archive extraction compatibility verified with tar 8
+  "skills@1.10.0>tar": "8.1.2"
 
 patchedDependencies:
   "@graphql-tools/utils@8.13.1": patches/@graphql-tools__utils@8.13.1.patch
