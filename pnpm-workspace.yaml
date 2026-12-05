@@ -111,7 +111,6 @@ overrides:
 
   # WebSocket security patches
   # GHSA-37g9-w4hg-h9qr
-  "@module-federation/dts-plugin@2.9.3>ws": "8.23.0"
   "@module-federation/dts-plugin@2.9.4>ws": "8.23.0"
   "engine.io-client@6.6.8>ws": "8.23.0"
 
