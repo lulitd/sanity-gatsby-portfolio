@@ -8,11 +8,10 @@
     "clean-cache": "gatsby clean",
     "serve": "gatsby serve",
     "dev": "gatsby develop",
-    "dev-clean": "npm run clean-cache && gatsby develop -H 0.0.0.0",
+    "dev-clean": "pnpm run clean-cache && gatsby develop -H 0.0.0.0",
     "lint": "eslint .",
-    "format": "prettier --write \"**/*.js\"",
-    "format:check": "prettier --check \"**/*.js\"",
-    "test": "echo \"Write tests! -> https://gatsby.app/unit-testing\""
+    "format": "prettier --write \"**/*.{js,jsx,mjs,cjs}\"",
+    "format:check": "prettier --check \"**/*.{js,jsx,mjs,cjs}\""
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

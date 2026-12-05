@@ -1,2 +1,11 @@
+# Web source and configuration files
 web/**/*.js text eol=lf
+web/**/*.jsx text eol=lf
+web/**/*.mjs text eol=lf
+web/**/*.cjs text eol=lf
+
+# Studio source and configuration files
 studio/**/*.js text eol=lf
+studio/**/*.jsx text eol=lf
+studio/**/*.mjs text eol=lf
+studio/**/*.cjs text eol=lf
