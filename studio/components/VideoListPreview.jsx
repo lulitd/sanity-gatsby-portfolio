@@ -1,4 +1,3 @@
-import React from "react";
 import VideoThumbnail from "./VideoThumbnail";
 
 export default function VideoListPreview(props) {

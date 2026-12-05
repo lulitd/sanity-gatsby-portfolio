@@ -141,7 +141,7 @@ export default function PortableTextRenderer({ value = [], style = {} }) {
         },
 
         // First heading shouldn't add top spacing
-        "& > :is(h1, h2, h3, h4, h5, h6):first-child": {
+        "& > :is(h1, h2, h3, h4, h5, h6):not(:not(style[data-emotion]) ~ *)": {
           mt: 0,
         },
 

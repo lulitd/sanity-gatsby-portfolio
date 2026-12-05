@@ -16,7 +16,12 @@ overrides:
 
   "@graphql-codegen/plugin-helpers@2.7.2>lodash": "4.18.1"
   "@graphql-codegen/plugin-helpers@3.1.2>lodash": "4.18.1"
-  "@oclif/core@4.14.0>minimatch": "11.0.1"
+
+  # Minimatch security patches
+  # GHSA-cf2h-pxjq-68xw
+  # GHSA-c859-jr93-m5j4
+  "@oclif/core@4.14.0>minimatch": "11.0.10"
+
   "@sanity/uuid@3.0.3>uuid": "11.1.1"
 
   # SVGO 3.x security patch — SVG component compilation
@@ -30,6 +35,11 @@ overrides:
   # Form-data security patch for legacy Axios
   "axios@0.34.0>form-data": "4.0.6"
   "browserslist@^4.0.0": "4.29.6"
+
+  # Windows command injection security patch
+  # GHSA-ghv9-86vm-4v8m
+  "cross-spawn@^7.0.0": "7.1.2"
+
   "css-loader@5.2.7>postcss": "8.5.33"
   "css-minimizer-webpack-plugin@2.0.0>postcss": "8.5.33"
   "css-minimizer-webpack-plugin@2.0.0>serialize-javascript": "7.1.4"
@@ -89,8 +99,8 @@ overrides:
 
   "socket.io-parser@~4.2.4": "4.2.7"
 
-  # Engine.IO security patch
-  "socket.io@4.8.3>engine.io": "6.6.10"
+  # Engine.IO security patch (GHSA-v775-f652-7rv6)
+  "socket.io@4.8.3>engine.io": "6.6.13"
   "socket.io@4.8.3>socket.io-adapter": "2.5.9"
 
   "gatsby-parcel-config@1.16.0>@parcel/reporter-dev-server": "-"
@@ -98,6 +108,18 @@ overrides:
   "gatsby-sharp@1.16.0>sharp": "0.35.5"
   "gatsby-plugin-sharp@5.16.0>sharp": "0.35.5"
   "gatsby-plugin-manifest@5.16.0>sharp": "0.35.5"
+
+  # WebSocket security patches
+  # GHSA-37g9-w4hg-h9qr
+  "@module-federation/dts-plugin@2.9.4>ws": "8.23.0"
+  "engine.io-client@6.6.8>ws": "8.23.0"
+
+  # Skills archive extraction compatibility verified with tar 8
+  "skills@1.10.0>tar": "8.1.2"
+
+  # Terser source map content leakage
+  # GHSA-6jpm-p5cq-9q44
+  "terser@^5.0.0": "5.51.4"
 
 patchedDependencies:
   "@graphql-tools/utils@8.13.1": patches/@graphql-tools__utils@8.13.1.patch

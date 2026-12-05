@@ -8,11 +8,10 @@
     "clean-cache": "gatsby clean",
     "serve": "gatsby serve",
     "dev": "gatsby develop",
-    "dev-clean": "npm run clean-cache && gatsby develop -H 0.0.0.0",
+    "dev-clean": "pnpm run clean-cache && gatsby develop -H 0.0.0.0",
     "lint": "eslint .",
-    "format": "prettier --write \"**/*.js\"",
-    "format:check": "prettier --check \"**/*.js\"",
-    "test": "echo \"Write tests! -> https://gatsby.app/unit-testing\""
+    "format": "prettier --write \"**/*.{js,jsx,mjs,cjs}\"",
+    "format:check": "prettier --check \"**/*.{js,jsx,mjs,cjs}\""
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
@@ -27,7 +26,7 @@
     "@theme-ui/typography": "^0.17.4",
     "babel-preset-gatsby": "^3.16.0",
     "date-fns": "^2.30.0",
-    "framer-motion": "^12.38.0",
+    "framer-motion": "^12.43.0",
     "gatsby": "^5.16.1",
     "gatsby-adapter-netlify": "^1.4.0",
     "gatsby-plugin-google-gtag": "5.16.0",
@@ -54,6 +53,7 @@
     "eslint-plugin-node": "^11.1.0",
     "eslint-plugin-promise": "^6.6.0",
     "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "4.6.2",
     "prettier": "^3.10.1"
   }
 }

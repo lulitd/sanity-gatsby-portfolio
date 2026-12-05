@@ -4,7 +4,7 @@ import { motion, useScroll, useTransform, useSpring, useReducedMotion } from "fr
 
 import SanityImage from "../atoms/image";
 
-const MotionBox = motion(Box);
+const MotionBox = motion.create(Box);
 
 const SplitHero = ({ mainImage, children, imagePosition = "right" }) => {
   const heroRef = useRef(null);

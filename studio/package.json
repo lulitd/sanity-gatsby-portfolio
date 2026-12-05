@@ -5,19 +5,19 @@
   "main": "package.json",
   "author": "Sanity <hello@sanity.io>",
   "scripts": {
-    "start": "pnpm exec sanity start",
+    "start": "pnpm run preview",
+    "preview": "pnpm exec sanity preview",
     "dev": "pnpm exec sanity dev",
-    "build": "pnpm exec sanity  build",
-    "graphql-deploy": "pnpm exec sanity  graphql deploy --playground",
-    "graphql-deploy--force": "pnpm exec sanity  graphql deploy --playground --force",
+    "build": "pnpm exec sanity build",
+    "graphql-deploy": "pnpm exec sanity graphql deploy --playground",
+    "graphql-deploy--force": "pnpm exec sanity graphql deploy --playground --force",
     "lint": "eslint .",
-    "format": "prettier --write \"**/*.js\"",
-    "format:check": "prettier --check \"**/*.js\"",
-    "test": "pnpm exec sanity check"
+    "format": "prettier --write \"**/*.{js,jsx,mjs,cjs}\"",
+    "format:check": "prettier --check \"**/*.{js,jsx,mjs,cjs}\"",
+    "test": "pnpm exec sanity schemas validate"
   },
   "dependencies": {
-    "@babel/eslint-parser": "^7.28.6",
-    "@sanity/cli": "^8.35.0",
+    "@sanity/cli": "^8.38.1",
     "@sanity/image-url": "2.2.0",
     "@sanity/ui": "4.4.14",
     "date-fns": "^2.30.0",
@@ -31,14 +31,10 @@
     "styled-components": "^6.7.0"
   },
   "devDependencies": {
-    "eslint": "^8.57.1",
+    "@sanity/eslint-config-studio": "7.0.0",
+    "eslint": "10.16.0",
     "eslint-config-prettier": "^10.1.9",
-    "eslint-config-standard": "^17.1.0",
-    "eslint-config-standard-react": "^13.0.0",
-    "eslint-plugin-import": "^2.32.0",
-    "eslint-plugin-node": "^11.1.0",
-    "eslint-plugin-promise": "^6.6.0",
-    "eslint-plugin-react": "^7.37.5",
+    "globals": "17.15.0",
     "prettier": "^3.10.1"
   }
 }
